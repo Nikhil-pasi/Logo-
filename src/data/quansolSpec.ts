@@ -13,18 +13,21 @@ export const TOTAL_DURATION = 7.0;
 export const TARGET_FPS = 60;
 export const TOTAL_FRAMES = Math.round(TOTAL_DURATION * TARGET_FPS); // 420
 
+const assetUrl = (relPath: string): string =>
+  `${import.meta.env.BASE_URL}${relPath.replace(/^\/+/, '')}`;
+
 export const SUPPLIED_ASSETS = {
-  standaloneQ: '/assets/aistudio/quansol-q-standalone-transparent_c80d5698.png',
-  appIcon: '/assets/aistudio/quansol-app-icon-transparent-canvas_a587effd.png',
-  fullLockup: '/assets/aistudio/Gemini_Generated_Image_z5kjf8z5kjf8z5kj_ccedb274.png',
-  variationsSheet: '/assets/aistudio/Designing_three_vector_logo_vari__5e0dd0f9_753b9801.png',
+  standaloneQ: assetUrl('assets/aistudio/quansol-q-standalone-transparent_c80d5698.png'),
+  appIcon: assetUrl('assets/aistudio/quansol-app-icon-transparent-canvas_a587effd.png'),
+  fullLockup: assetUrl('assets/aistudio/Gemini_Generated_Image_z5kjf8z5kjf8z5kj_ccedb274.png'),
+  variationsSheet: assetUrl('assets/aistudio/Designing_three_vector_logo_vari__5e0dd0f9_753b9801.png'),
 } as const;
 
 export const CHARACTER_PORTRAIT_URLS = [
-  '/src/assets/images/cleaner_pro_brush_1796839408642.jpg',
-  '/src/assets/images/cleaner_pro_squeegee_1796839409532.jpg',
-  '/src/assets/images/cleaner_pro_spray_1796839409960.jpg',
-  '/src/assets/images/cleaner_pro_sprayer_clean_1796839438378.jpg',
+  assetUrl('src/assets/images/cleaner_pro_brush_1796839408642.jpg'),
+  assetUrl('src/assets/images/cleaner_pro_squeegee_1796839409532.jpg'),
+  assetUrl('src/assets/images/cleaner_pro_spray_1796839409960.jpg'),
+  assetUrl('src/assets/images/cleaner_pro_sprayer_clean_1796839438378.jpg'),
 ] as const;
 
 export const BRAND_HEX = {
