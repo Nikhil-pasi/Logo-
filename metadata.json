@@ -1,0 +1,6 @@
+{
+  "name": "QuanSol Brand Motion Studio",
+  "description": "2D flat-vector logo animation studio and 1080p 60fps exporter for the QuanSol solar-cleaning marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
